@@ -10,10 +10,21 @@ COPY . .
 
 RUN npm run build
 
-FROM nginx:stable-alpine
+FROM node:24-alpine AS runtime
 
-COPY --from=build /app/dist /usr/share/nginx/html
+WORKDIR /app
 
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+ENV NODE_ENV=production
+ENV PORT=4000
 
-EXPOSE 80
+COPY package.json package-lock.json ./
+
+RUN npm ci --omit=dev
+
+COPY --from=build /app/dist ./dist
+
+USER node
+
+EXPOSE 4000
+
+CMD ["node", "dist/techlionDigital/server/server.mjs"]
