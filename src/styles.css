@@ -952,15 +952,20 @@ div#bgLeftContainer svg {
 }
 
 .skill-categories ul li .sub-text {
-  font-size:18px;
-  color:#33213b;
-  margin-bottom:20px;
+  font-size: 18px;
+    color: #33213b;
+    margin-bottom: 20px;
+    font-family: 'jaf-mashine';
+    font-weight: 100;
+    margin: 10px 0px 20px;
 }
 
 .skill-categories ul li p {
-  font-size: 14px;
-  color: #33213b;
-  text-transform: none !important;
+  font-size: 16px;
+    color: #33213b;
+    text-transform: none!important;
+    font-family: 'Fenwick';
+    line-height: 1.5em;
 }
 /* RESPONSIVE STYLES */
 /* Vertical Mode */
