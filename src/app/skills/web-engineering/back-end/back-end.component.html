@@ -2,23 +2,38 @@
     <ul>
         <li>
             <strong>Server-Side Languages</strong>
-            <p>Technologies such as Node.js, Python, Java, PHP, and Ruby for building scalable server applications.</p>
+            <p class="sub-text">Technologies such as Node.js, Python, Java, PHP, and Ruby for building scalable server applications.</p>
+            <p>I built C# APIs for branch operations and used Python with Pandas for ATM reporting. In Sentinel, I use
+                FastAPI for requests and a separate Python worker for scheduled updates so the dashboard can read data
+                without running a background job itself.</p>
         </li>
         <li>
             <strong>Databases</strong>
-            <p>Relational (MySQL, PostgreSQL) and NoSQL (MongoDB, Redis) databases for data storage and management.</p>
+            <p class="sub-text">Relational (MySQL, PostgreSQL) and NoSQL (MongoDB, Redis) databases for data storage and management.</p>
+            <p>I start by defining what one row represents and which relationships the database should enforce. With
+                PostgreSQL, I use keys and constraints to protect those relationships, then test the SQL against the filters
+                and joins the interface actually needs.</p>
         </li>
         <li>
             <strong>API Development</strong>
-            <p>RESTful and GraphQL APIs for communication between front-end and back-end systems.</p>
+            <p class="sub-text">RESTful and GraphQL APIs for communication between front-end and back-end systems.</p>
+            <p>I design a REST endpoint around what the caller needs to accomplish. I define the request, response and
+                failure cases together. For Sentinel, FastAPI gives me a concrete way to describe and validate the data the
+                React application expects.</p>
         </li>
         <li>
             <strong>Authentication & Security</strong>
-            <p>Implementing user authentication, authorization, and data protection best practices.</p>
+            <p class="sub-text">Implementing user authentication, authorization, and data protection best practices.</p>
+            <p>For an embedded Salesforce widget, I trace how a user signs in, how the application establishes identity and
+                what data the user may access. I check expired sessions and denied requests as carefully as a successful
+                single sign-on.</p>
         </li>
         <li>
             <strong>DevOps & Deployment</strong>
-            <p>Continuous integration, cloud hosting, and containerization for efficient deployment and scaling.</p>
+            <p class="sub-text">Continuous integration, cloud hosting, and containerization for efficient deployment and scaling.</p>
+            <p>I package services in Docker and keep their configuration separate from the application image. On my Linux
+                server, Nginx receives public requests while Sentinel’s API, worker and PostgreSQL communicate over a
+                private Docker network.</p>
         </li>
     </ul>
 </div>

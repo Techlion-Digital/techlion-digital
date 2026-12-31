@@ -951,6 +951,17 @@ div#bgLeftContainer svg {
   padding-top:40px;
 }
 
+.skill-categories ul li .sub-text {
+  font-size:18px;
+  color:#33213b;
+  margin-bottom:20px;
+}
+
+.skill-categories ul li p {
+  font-size: 14px;
+  color: #33213b;
+  text-transform: none !important;
+}
 /* RESPONSIVE STYLES */
 /* Vertical Mode */
 

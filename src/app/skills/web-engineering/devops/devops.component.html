@@ -2,25 +2,36 @@
     <ul>
         <li>
             <strong>Continuous Integration & Delivery (CI/CD)</strong>
-            <p class="sub-cat">Automating build, test, and deployment pipelines for faster and reliable releases.</p>
-            <p class="example">Developed custom CI/CD pipelines (YAML/DOCKER/gitlab.ci) to automatically deploy and serve both front and back end applications on Windows, Linux, and Kubernetes.
-            <p class="example">Installed pipeline jobs such as linting, testing & scanning to uphold cyber security standards throughout the deploy process.</p>
+            <p class="sub-text">Automating build, test, and deployment pipelines for faster and reliable releases.</p>
+           <p>I use GitLab CI/CD to automate the build, test, and deployment of the application. I also used Docker to containerize the application and Kubernetes to deploy the application to the cloud.</p>
         </li>
         <li>
             <strong>Monitoring & Logging</strong>
-            <p class="sub-cat">Tracking system performance and application health to ensure reliability and quick issue resolution.</p>
+            <p class="sub-text">Tracking system performance and application health to ensure reliability and quick issue resolution.</p>
+            <p>When an issue appears after a release, I use Datadog to compare errors and response times before and after
+                deployment. I narrow the investigation to an affected request or service, check the relevant logs and repeat
+                the same workflow after the fix.</p>
         </li>
         <li>
             <strong>Configuration Management</strong>
-            <p class="sub-cat">Automating system configurations to maintain consistency across environments.</p>
+            <p class="sub-text">Automating system configurations to maintain consistency across environments.</p>
+            <p>I use Docker Compose to define services, networks and persistent storage. I keep environment-specific
+                settings outside the image and validate the resolved configuration before starting a deployment. That makes
+                it easier to distinguish an application bug from a configuration problem.</p>
         </li>
         <li>
             <strong>Security & Compliance</strong>
-            <p class="sub-cat">Integrating security practices and compliance checks throughout the development lifecycle.</p>
+            <p class="sub-text">Integrating security practices and compliance checks throughout the development lifecycle.</p>
+            <p>I bring authentication, data access and deployment requirements into the design discussion. At M&T Bank, I
+                guided the Branch Experience Portal through cybersecurity and DevOps reviews. On Sentinel, I limit which
+                services the public can reach through Nginx.</p>
         </li>
         <li>
             <strong>Collaboration & Communication</strong>
-            <p class="sub-cat">Facilitating teamwork between development and operations for efficient workflows.</p>
+            <p class="sub-text">Facilitating teamwork between development and operations for efficient workflows.</p>
+            <p>For weekly releases, I identify what changed, which workflows are affected and who can verify each one.
+                When a check fails, I share the observed behavior and the next decision so engineering and client teams can
+                work from the same facts.</p>
         </li>
     </ul>
 </div>
